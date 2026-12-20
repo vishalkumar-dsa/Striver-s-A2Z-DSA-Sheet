@@ -11,7 +11,7 @@ Striver's A2Z DSA Sheet.
 - Language: Java
 - Topic: Basic Maths
 - Status: In Progress
-- Problems Solved: 5
+- Problems Solved: 8
 
 ## 💻 Solutions
 
